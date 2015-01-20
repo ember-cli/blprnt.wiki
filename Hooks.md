@@ -1,3 +1,14 @@
+## Hooks overview
+Blueprint should provide several hooks to allow blueprint authors to do things like:
+* Lookup and install other blueprints
+* AST transforms on generated files
+* Use custom fileMap tokens
+
+Other hooks should allow projects that implement blueprint to do things like:
+* Add ui output (made pluggable with addons)
+* Perform a dry-run of the install
+* Perform environment specific operations
+
 ## List of hooks
 
 # install
