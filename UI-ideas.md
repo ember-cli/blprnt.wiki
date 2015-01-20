@@ -1,4 +1,4 @@
-The ui output is not necessarily something that should be in blueprint itself. Using the hooks provided by blueprint, an implementation of blueprint should be able to inject the ui through the options object. This will allow maximum flexibility for implementing a ui.
+The ui output is not necessarily something that should be in blueprint itself. Using the hooks provided by blueprint, an implementation of blueprint should be able to inject the ui through the options object. This will allow lots of flexibility for implementing the ui output.
 
 ```js
 // We setup the base blueprint with all the ui output in the hooks
