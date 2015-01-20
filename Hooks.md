@@ -28,3 +28,6 @@ Other hooks should allow projects that implement blueprint to do things like:
 
 # Other
 * fileMapTokens
+
+## Questions
+* Should we provide a separate set of hooks for projects (like ui output) and another for blueprint authors?
