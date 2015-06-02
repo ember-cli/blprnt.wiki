@@ -1,0 +1,1 @@
+We should use [estemplate](https://github.com/estools/estemplate) for our blueprint templating. See [ember-cli#3815](https://github.com/ember-cli/ember-cli/issues/3815)
